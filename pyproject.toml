@@ -1,0 +1,17 @@
+[project]
+name = "dynamic-visualization"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "David A. Davis", email = "your-github-email@example.com" }
+]
+requires-python = ">=3.15"
+dependencies = []
+
+[project.scripts]
+dynamic-visualization = "dynamic_visualization:main"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
